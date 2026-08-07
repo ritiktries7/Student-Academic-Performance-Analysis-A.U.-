@@ -10,7 +10,7 @@ import streamlit as st
 import pandas as pd
 from query_engine import QueryEngine, normalise_year, normalise_institution
 
-st.set_page_config(page_title="BSc Result Query Tool", page_icon="🎓", layout="centered")
+st.set_page_config(page_title="🎓 Central University of Allahabad - BSc Result Query", page_icon="🎓", layout="centered")
 
 
 @st.cache_resource
@@ -25,7 +25,7 @@ except FileNotFoundError as e:
              f"students_clean.csv and subjects_long.csv into the data/ folder, next to app.py.")
     st.stop()
 
-st.title("🎓 BSc Result Query Tool")
+st.title("🎓 Central University of Allahabad - BSc Result Query")
 st.caption("Type a command below, or click one of the examples in the sidebar.")
 
 HELP_TEXT = """

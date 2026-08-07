@@ -64,7 +64,9 @@ The raw files came out of a PDF-to-Excel conversion and had a few quirks that ar
 
 A Streamlit app lets you query the results directly — no need to open a notebook.
 
-**Live demo:** <your Streamlit URL here once deployed>
+## 🚀 Live Demo
+
+[Open Central University of Allahabad BSc Result Query](https://au-bachelors-bsc-result-query.streamlit.app/)
 
 Example commands:
 - `/passfail year1` — result counts and percentages
